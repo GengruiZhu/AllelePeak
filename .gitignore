@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+_validation/
+allelepeak_out/
+scratch/
+native/*.dll
+native/*.so
+native/*.dylib
+native/build.json

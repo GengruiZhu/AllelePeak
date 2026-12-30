@@ -1,0 +1,15 @@
+name: allelepeak
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - numpy>=1.24
+  - scipy>=1.10
+  - pysam>=0.22
+  - samtools>=1.17
+  - bowtie2>=2.5
+  - macs2
+  - deeptools
+  - cxx-compiler
+  - cmake

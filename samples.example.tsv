@@ -1,0 +1,5 @@
+sample	role	tissue	replicate	batch	bam	r1	r2	peaks	control
+Input_merged	input	pooled	1	batch1	/path/to/Input.marked.bam	-	-	-	-
+Base_rep1	ip	Base	1	batch1	/path/to/Base_rep1.marked.bam	-	-	/path/to/Base_rep1.narrowPeak	Input_merged
+Base_rep2	ip	Base	2	batch1	/path/to/Base_rep2.marked.bam	-	-	/path/to/Base_rep2.narrowPeak	Input_merged
+Base_rep3	ip	Base	3	batch1	/path/to/Base_rep3.marked.bam	-	-	/path/to/Base_rep3.narrowPeak	Input_merged

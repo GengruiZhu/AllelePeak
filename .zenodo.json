@@ -1,0 +1,54 @@
+{
+  "title": "AllelePeak v1.2: identifiability-aware copy-resolved epigenomic quantification across diploid and polyploid genomes",
+  "upload_type": "software",
+  "version": "1.2.0",
+  "description": "AllelePeak v1.2 is an identifiability-aware framework for copy- and haplotype-resolved quantification and differential analysis of short-read epigenomic assays (ATAC-seq and ChIP-seq) across diploid and complex polyploid genomes. It combines synteny-guided homologous regulatory unit (HRU) projection, a background-absorbing global expectation-maximization model with empirical fragment-length and Tn5 cut-site modeling, adaptive grouping of unidentifiable copies into minimal resolvable units, and uncertainty-aware Rubin-Swish differential testing. The release includes Python source code, a C++17/OpenMP native kernel, documentation, examples, and tests. Code: https://github.com/GengruiZhu/AllelePeak (tag v1.2.0).",
+  "creators": [
+    {
+      "name": "Chen, Yi",
+      "affiliation": "State Key Lab for Conservation and Utilization of Subtropical Agro-Biological Resources, Guangxi Key Lab for Sugarcane Biology, College of Agriculture, Guangxi University, Nanning, China"
+    },
+    {
+      "name": "Zhu, GengRui",
+      "affiliation": "State Key Lab for Conservation and Utilization of Subtropical Agro-Biological Resources, Guangxi Key Lab for Sugarcane Biology, College of Agriculture, Guangxi University, Nanning, China"
+    },
+    {
+      "name": "He, Hao",
+      "affiliation": "State Key Lab for Conservation and Utilization of Subtropical Agro-Biological Resources, Guangxi Key Lab for Sugarcane Biology, College of Agriculture, Guangxi University, Nanning, China"
+    },
+    {
+      "name": "Huang, ShouBian",
+      "affiliation": "State Key Lab for Conservation and Utilization of Subtropical Agro-Biological Resources, Guangxi Key Lab for Sugarcane Biology, College of Agriculture, Guangxi University, Nanning, China"
+    },
+    {
+      "name": "Wu, Chuli",
+      "affiliation": "State Key Lab for Conservation and Utilization of Subtropical Agro-Biological Resources, Guangxi Key Lab for Sugarcane Biology, College of Agriculture, Guangxi University, Nanning, China"
+    },
+    {
+      "name": "Yao, JiaYu",
+      "affiliation": "State Key Lab for Conservation and Utilization of Subtropical Agro-Biological Resources, Guangxi Key Lab for Sugarcane Biology, College of Agriculture, Guangxi University, Nanning, China"
+    },
+    {
+      "name": "Zhang, Jisen",
+      "affiliation": "State Key Lab for Conservation and Utilization of Subtropical Agro-Biological Resources, Guangxi Key Lab for Sugarcane Biology, College of Agriculture, Guangxi University, Nanning, China"
+    },
+    {
+      "name": "Zhang, Qing",
+      "affiliation": "State Key Lab for Conservation and Utilization of Subtropical Agro-Biological Resources, Guangxi Key Lab for Sugarcane Biology, College of Agriculture, Guangxi University, Nanning, China"
+    }
+  ],
+  "keywords": [
+    "AllelePeak",
+    "polyploid epigenomics",
+    "ATAC-seq",
+    "ChIP-seq",
+    "copy-resolved quantification",
+    "expectation-maximization",
+    "Rubin-Swish",
+    "uncertainty propagation",
+    "sugarcane"
+  ],
+  "license": "mit",
+  "language": "eng",
+  "access_right": "open"
+}
